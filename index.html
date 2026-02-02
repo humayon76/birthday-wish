@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Wish</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center; 
+      height: 100vh; 
+      background: linear-gradient(to right, #ff7eb3, #ff758c);
+      color: white;
+      text-align: center;
+    }
+    input, button { padding: 10px; margin: 10px; border-radius: 5px; border: none; }
+    button { background-color: #fff; color: #ff758c; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h1>Enter Your Name</h1>
+  <input type="text" id="nameInput" placeholder="Your Name">
+  <button onclick="submitName()">Submit</button>
+
+  <div id="mathDiv" style="display:none;">
+    <p id="mathQuestion"></p>
+    <input type="number" id="answerInput">
+    <button onclick="checkAnswer()">Submit Answer</button>
+  </div>
+
+  <div id="birthdayDiv" style="display:none;">
+    <p id="birthdayText"></p>
+    <button onclick="wish()">Get Your Birthday Wish</button>
+  </div>
+
+  <div id="wishDiv" style="display:none;">
+    <p id="wishText"></p>
+  </div>
+
+<script>
+let name = "";
+function submitName() {
